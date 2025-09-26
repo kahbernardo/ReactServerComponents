@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    font-feature-settings: 'rlig' 1, 'calt' 1;
+  }
+}
+
+@layer components {
+  .nextjs-gradient {
+    background: linear-gradient(135deg, #000000 0%, #1f2937 50%, #3b82f6 100%);
+  }
+  
+  .card-hover {
+    @apply transition-all duration-300 hover:scale-105 hover:shadow-xl;
+  }
+  
+  .metric-card {
+    @apply bg-white/90 backdrop-blur-sm border border-nextjs-gray-200 rounded-xl p-6 text-center shadow-lg;
+  }
+  
+  .benefit-card {
+    @apply bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 border border-nextjs-gray-200;
+  }
+  
+  .code-block {
+    @apply bg-nextjs-gray-900 text-nextjs-white p-4 rounded-lg font-mono text-sm overflow-x-auto;
+  }
+  
+  .linkedin-post {
+    @apply bg-white rounded-2xl p-8 shadow-xl border border-nextjs-gray-200;
+  }
+  
+  .nextjs-button {
+    @apply bg-nextjs-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-nextjs-blue-700 transition-colors duration-200;
+  }
+}
